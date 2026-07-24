@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber Guardian — Learn to Beat Online Threats</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Animated background grid for cyber theme -->
+<div class="bg-grid" aria-hidden="true"></div>
+
+<!-- ======================= HOME SCREEN ======================= -->
+<section id="home-screen" class="screen active">
+  <div class="home-card">
+    <div class="shield-icon">🛡️</div>
+    <h1 class="logo-title">CYBER<span>GUARDIAN</span></h1>
+    <p class="tagline">Train to protect the digital world, one mission at a time.</p>
+
+    <div class="home-buttons">
+      <button id="start-btn" class="btn btn-primary">▶ Start Mission</button>
+      <button id="instructions-btn" class="btn btn-secondary">📖 How To Play</button>
+    </div>
+
+    <p class="home-footer">8 Levels &bull; 13 Cybersecurity Skills &bull; Fully Offline</p>
+  </div>
+</section>
+
+<!-- ======================= INSTRUCTIONS SCREEN ======================= -->
+<section id="instructions-screen" class="screen">
+  <div class="panel-card">
+    <h2>📖 Mission Briefing</h2>
+    <div class="instructions-content">
+      <p>Welcome, Guardian. Online threats are everywhere — your job is to spot them before they cause harm.</p>
+      <ul>
+        <li>🔑 <strong>Level 1 — Strong Passwords:</strong> Choose the toughest password to crack.</li>
+        <li>📧 <strong>Level 2 — Phishing Emails:</strong> Decide if an email is a scam or genuine.</li>
+        <li>🌐 <strong>Level 3 — Fake Websites:</strong> Spot fraudulent web addresses.</li>
+        <li>📁 <strong>Level 4 — Safe Downloads:</strong> Drag files into Safe or Quarantine.</li>
+        <li>❌ <strong>Level 5 — Suspicious Pop-ups:</strong> Close dangerous pop-ups before time runs out — never click the bait!</li>
+        <li>🧩 <strong>Level 6 — Malware Match-Up:</strong> Match cyber terms to their meanings.</li>
+        <li>📶 <strong>Level 7 — Wi-Fi & 2FA:</strong> Make the safest call in real-world scenarios.</li>
+        <li>🔒 <strong>Level 8 — Privacy & Cyberbullying:</strong> Protect personal info and respond to online abuse.</li>
+      </ul>
+      <p>You start with <strong>3 lives</strong> ❤️❤️❤️. A wrong answer or a missed timer costs one life. Run out of lives and it's Game Over — but every correct, fast answer boosts your score!</p>
+    </div>
+    <button id="back-home-btn" class="btn btn-secondary">⬅ Back to Home</button>
+  </div>
+</section>
+
+<!-- ======================= GAME SCREEN (HUD + LEVEL AREA) ======================= -->
+<section id="game-screen" class="screen">
+  <header class="hud">
+    <div class="hud-item">
+      <span class="hud-label">Score</span>
+      <span id="score-display" class="hud-value">0</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">Lives</span>
+      <span id="lives-display" class="hud-value">❤️❤️❤️</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">Time</span>
+      <span id="timer-display" class="hud-value">--</span>
+    </div>
+    <div class="hud-item hud-level">
+      <span class="hud-label">Level <span id="level-number">1</span>/8</span>
+      <span id="level-title" class="hud-value">--</span>
+    </div>
+  </header>
+
+  <div class="progress-bar-track">
+    <div id="progress-bar-fill" class="progress-bar-fill"></div>
+  </div>
+
+  <main id="level-container" class="level-container">
+    <!-- Level content injected here by script.js -->
+  </main>
+
+  <div id="feedback-banner" class="feedback-banner"></div>
+</section>
+
+<!-- ======================= WIN SCREEN ======================= -->
+<section id="win-screen" class="screen">
+  <div class="panel-card end-card win-card">
+    <div class="end-icon">🏆</div>
+    <h2>Mission Complete!</h2>
+    <p>You've successfully defended the network from every threat.</p>
+    <p class="final-score">Final Score: <span id="win-score">0</span></p>
+    <p class="final-lives">Lives Remaining: <span id="win-lives">0</span> ❤️</p>
+    <button id="restart-btn-win" class="btn btn-primary">🔄 Play Again</button>
+    <button id="home-btn-win" class="btn btn-secondary">🏠 Home</button>
+  </div>
+</section>
+
+<!-- ======================= GAME OVER SCREEN ======================= -->
+<section id="gameover-screen" class="screen">
+  <div class="panel-card end-card gameover-card">
+    <div class="end-icon">💀</div>
+    <h2>Network Breached!</h2>
+    <p>You ran out of lives. Even guardians learn from mistakes — try again!</p>
+    <p class="final-score">Score Reached: <span id="over-score">0</span></p>
+    <p class="final-level">Reached Level: <span id="over-level">1</span>/8</p>
+    <button id="restart-btn-over" class="btn btn-primary">🔄 Try Again</button>
+    <button id="home-btn-over" class="btn btn-secondary">🏠 Home</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
